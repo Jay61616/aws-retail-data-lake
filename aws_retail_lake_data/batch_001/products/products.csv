@@ -1,0 +1,81 @@
+product_id,product_name,category,brand,unit_price,is_active
+P0001,Data Analytics Handbook 001,Books,Northstar Press,36.50,true
+P0002,Everyday Backpack 002,Apparel,Threadline,57.77,true
+P0003,USB-C Hub 003,Electronics,Orbit,48.84,true
+P0004,Wireless Mouse 004,Electronics,NovaTech,41.66,true
+P0005,Water Bottle 005,Sports,PeakWorks,21.96,true
+P0006,Bluetooth Speaker 006,Electronics,NovaTech,88.64,true
+P0007,Storage Organizer 007,Home,Hearth & Co,21.38,true
+P0008,Storage Organizer 008,Home,Hearth & Co,10.20,true
+P0009,Storage Organizer 009,Home,Hearth & Co,33.73,true
+P0010,Everyday Backpack 010,Apparel,Threadline,73.56,true
+P0011,Bluetooth Speaker 011,Electronics,NovaTech,37.81,true
+P0012,Desk Lamp 012,Home,Hearth & Co,59.13,true
+P0013,Data Analytics Handbook 013,Books,Northstar Press,22.98,true
+P0014,Bluetooth Speaker 014,Electronics,NovaTech,130.98,true
+P0015,Everyday Backpack 015,Apparel,Threadline,67.55,true
+P0016,Storage Organizer 016,Home,Hearth & Co,47.96,true
+P0017,Yoga Mat 017,Sports,PeakWorks,69.55,true
+P0018,Yoga Mat 018,Sports,PeakWorks,37.39,true
+P0019,Everyday Backpack 019,Apparel,Threadline,88.76,true
+P0020,Storage Organizer 020,Home,Hearth & Co,47.52,true
+P0021,Skincare Set 021,Beauty,Luma,27.77,true
+P0022,USB-C Hub 022,Electronics,Orbit,35.46,true
+P0023,Desk Lamp 023,Home,Hearth & Co,53.25,true
+P0024,USB-C Hub 024,Electronics,Orbit,67.93,true
+P0025,Storage Organizer 025,Home,Hearth & Co,38.11,true
+P0026,Wireless Mouse 026,Electronics,NovaTech,63.38,true
+P0027,Wireless Mouse 027,Electronics,NovaTech,52.71,true
+P0028,Storage Organizer 028,Home,Hearth & Co,34.50,true
+P0029,Data Analytics Handbook 029,Books,Northstar Press,26.44,true
+P0030,Storage Organizer 030,Home,Hearth & Co,13.22,true
+P0031,USB-C Hub 031,Electronics,Orbit,60.21,true
+P0032,Skincare Set 032,Beauty,Luma,26.65,true
+P0033,Water Bottle 033,Sports,PeakWorks,24.75,true
+P0034,Skincare Set 034,Beauty,Luma,46.35,true
+P0035,Bluetooth Speaker 035,Electronics,NovaTech,24.77,true
+P0036,Data Analytics Handbook 036,Books,Northstar Press,35.46,true
+P0037,Water Bottle 037,Sports,PeakWorks,33.74,true
+P0038,Data Analytics Handbook 038,Books,Northstar Press,50.73,true
+P0039,Yoga Mat 039,Sports,PeakWorks,35.83,true
+P0040,USB-C Hub 040,Electronics,Orbit,29.99,true
+P0041,Data Analytics Handbook 041,Books,Northstar Press,37.94,true
+P0042,Bluetooth Speaker 042,Electronics,NovaTech,138.98,true
+P0043,Yoga Mat 043,Sports,PeakWorks,62.90,true
+P0044,Desk Lamp 044,Home,Hearth & Co,25.24,true
+P0045,Skincare Set 045,Beauty,Luma,19.13,true
+P0046,Yoga Mat 046,Sports,PeakWorks,22.54,true
+P0047,Storage Organizer 047,Home,Hearth & Co,15.72,true
+P0048,Skincare Set 048,Beauty,Luma,35.64,true
+P0049,Water Bottle 049,Sports,PeakWorks,12.76,true
+P0050,Data Analytics Handbook 050,Books,Northstar Press,50.80,true
+P0051,Storage Organizer 051,Home,Hearth & Co,17.62,true
+P0052,Wireless Mouse 052,Electronics,NovaTech,53.66,true
+P0053,Skincare Set 053,Beauty,Luma,70.41,true
+P0054,Data Analytics Handbook 054,Books,Northstar Press,36.30,true
+P0055,Wireless Mouse 055,Electronics,NovaTech,13.46,true
+P0056,Bluetooth Speaker 056,Electronics,NovaTech,92.87,true
+P0057,Storage Organizer 057,Home,Hearth & Co,12.56,true
+P0058,Skincare Set 058,Beauty,Luma,20.35,true
+P0059,USB-C Hub 059,Electronics,Orbit,61.74,true
+P0060,Bluetooth Speaker 060,Electronics,NovaTech,42.61,true
+P0061,Yoga Mat 061,Sports,PeakWorks,43.64,true
+P0062,Everyday Backpack 062,Apparel,Threadline,50.97,true
+P0063,Everyday Backpack 063,Apparel,Threadline,63.75,true
+P0064,Desk Lamp 064,Home,Hearth & Co,89.41,true
+P0065,Data Analytics Handbook 065,Books,Northstar Press,24.80,true
+P0066,Storage Organizer 066,Home,Hearth & Co,42.69,true
+P0067,Wireless Mouse 067,Electronics,NovaTech,47.67,true
+P0068,Wireless Mouse 068,Electronics,NovaTech,17.39,true
+P0069,Water Bottle 069,Sports,PeakWorks,18.08,true
+P0070,Bluetooth Speaker 070,Electronics,NovaTech,132.14,true
+P0071,Wireless Mouse 071,Electronics,NovaTech,27.77,true
+P0072,Bluetooth Speaker 072,Electronics,NovaTech,123.42,true
+P0073,Skincare Set 073,Beauty,Luma,34.27,false
+P0074,Desk Lamp 074,Home,Hearth & Co,17.10,true
+P0075,Data Analytics Handbook 075,Books,Northstar Press,26.96,false
+P0076,Wireless Mouse 076,Electronics,NovaTech,50.49,true
+P0077,Data Analytics Handbook 077,Books,Northstar Press,32.26,true
+P0078,Desk Lamp 078,Home,Hearth & Co,26.62,true
+P0079,Bluetooth Speaker 079,Electronics,NovaTech,118.12,true
+P0080,USB-C Hub 080,Electronics,Orbit,66.10,true

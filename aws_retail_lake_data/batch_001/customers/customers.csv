@@ -1,0 +1,301 @@
+customer_id,first_name,last_name,email,city,state,region,signup_date,is_active
+C00001,Liam,Wilson,liam.wilson.1@example.com,Austin,TX,South,2024-06-20,true
+C00002,Mia,Anderson,mia.anderson.2@example.com,Boston,MA,East,2024-11-20,true
+C00003,Charlotte,Anderson,charlotte.anderson.3@example.com,Dallas,TX,South,2025-06-14,true
+C00004,Oliver,Anderson,oliver.anderson.4@example.com,Chicago,IL,Midwest,2025-09-26,true
+C00005,Elijah,Garcia,elijah.garcia.5@example.com,Dallas,TX,South,2025-10-09,true
+C00006,Mateo,Williams,mateo.williams.6@example.com,Austin,TX,South,2024-07-30,true
+C00007,Noah,Davis,noah.davis.7@example.com,San Francisco,CA,West,2025-12-12,true
+C00008,Ethan,Smith,ethan.smith.8@example.com,Dallas,TX,South,2025-12-29,true
+C00009,Lucas,Taylor,lucas.taylor.9@example.com,Seattle,WA,West,2024-12-13,true
+C00010,Sophia,Smith,sophia.smith.10@example.com,Portland,OR,West,2024-03-29,true
+C00011,Oliver,Thomas,oliver.thomas.11@example.com,Portland,OR,West,2024-01-07,true
+C00012,Isabella,Davis,isabella.davis.12@example.com,Philadelphia,PA,East,2024-12-01,true
+C00013,Leo,Smith,leo.smith.13@example.com,New York,NY,East,2024-03-02,true
+C00014,Noah,Martin,noah.martin.14@example.com,New York,NY,East,2024-07-27,true
+C00015,Oliver,Williams,oliver.williams.15@example.com,Detroit,MI,Midwest,2025-02-27,true
+C00016,Sophia,Anderson,sophia.anderson.16@example.com,Detroit,MI,Midwest,2024-08-16,true
+C00017,Evelyn,Davis,evelyn.davis.17@example.com,Boston,MA,East,2024-05-29,true
+C00018,Mateo,Anderson,mateo.anderson.18@example.com,Austin,TX,South,2025-04-12,true
+C00019,Charlotte,Martin,charlotte.martin.19@example.com,Detroit,MI,Midwest,2024-01-16,true
+C00020,Ethan,Williams,ethan.williams.20@example.com,Chicago,IL,Midwest,2024-05-27,false
+C00021,Ava,Martin,ava.martin.21@example.com,Portland,OR,West,2024-04-05,true
+C00022,Mateo,Garcia,mateo.garcia.22@example.com,Boston,MA,East,2024-03-01,true
+C00023,Aiden,Jones,aiden.jones.23@example.com,Portland,OR,West,2024-03-19,false
+C00024,Sophia,Johnson,sophia.johnson.24@example.com,San Francisco,CA,West,2025-03-22,true
+C00025,Charlotte,Smith,charlotte.smith.25@example.com,Boston,MA,East,2025-02-19,true
+C00026,James,Moore,james.moore.26@example.com,Detroit,MI,Midwest,2024-07-24,true
+C00027,Sophia,Jones,sophia.jones.27@example.com,Columbus,OH,Midwest,2025-06-20,true
+C00028,Grace,Thomas,grace.thomas.28@example.com,Detroit,MI,Midwest,2025-11-26,true
+C00029,Sophia,Davis,sophia.davis.29@example.com,Portland,OR,West,2025-06-05,true
+C00030,Mia,Wilson,mia.wilson.30@example.com,Dallas,TX,South,2024-06-22,true
+C00031,Lucas,Smith,lucas.smith.31@example.com,San Francisco,CA,West,2024-02-10,true
+C00032,Mia,Brown,mia.brown.32@example.com,Boston,MA,East,2024-12-29,true
+C00033,Leo,Smith,leo.smith.33@example.com,Boston,MA,East,2025-03-29,true
+C00034,Leo,Thomas,leo.thomas.34@example.com,Columbus,OH,Midwest,2024-10-12,false
+C00035,Harper,Martin,harper.martin.35@example.com,Chicago,IL,Midwest,2025-12-12,true
+C00036,James,Davis,james.davis.36@example.com,Portland,OR,West,2024-07-10,true
+C00037,Charlotte,Smith,charlotte.smith.37@example.com,Miami,FL,South,2025-09-12,true
+C00038,Amelia,Anderson,amelia.anderson.38@example.com,Seattle,WA,West,2025-03-24,true
+C00039,Aiden,Smith,aiden.smith.39@example.com,Seattle,WA,West,2024-10-10,true
+C00040,Isabella,Martin,isabella.martin.40@example.com,Chicago,IL,Midwest,2025-04-23,true
+C00041,Amelia,Miller,amelia.miller.41@example.com,Columbus,OH,Midwest,2025-04-11,true
+C00042,Amelia,Moore,amelia.moore.42@example.com,Philadelphia,PA,East,2025-04-27,true
+C00043,Noah,Williams,noah.williams.43@example.com,New York,NY,East,2024-06-19,true
+C00044,Sophia,Brown,sophia.brown.44@example.com,Boston,MA,East,2024-06-06,true
+C00045,Sophia,Martin,sophia.martin.45@example.com,Seattle,WA,West,2025-05-29,true
+C00046,Liam,Anderson,liam.anderson.46@example.com,Philadelphia,PA,East,2024-12-27,true
+C00047,Ethan,Jones,ethan.jones.47@example.com,Chicago,IL,Midwest,2025-02-17,true
+C00048,Isabella,Johnson,isabella.johnson.48@example.com,Columbus,OH,Midwest,2024-10-08,true
+C00049,Ethan,Anderson,ethan.anderson.49@example.com,Columbus,OH,Midwest,2024-06-02,true
+C00050,Evelyn,Davis,evelyn.davis.50@example.com,Los Angeles,CA,West,2025-06-22,true
+C00051,Ava,Anderson,ava.anderson.51@example.com,Dallas,TX,South,2025-06-30,true
+C00052,James,Smith,james.smith.52@example.com,New York,NY,East,2025-10-02,true
+C00053,Sophia,Garcia,sophia.garcia.53@example.com,Dallas,TX,South,2024-11-15,true
+C00054,Oliver,Miller,oliver.miller.54@example.com,San Francisco,CA,West,2024-09-30,true
+C00055,Mia,Taylor,mia.taylor.55@example.com,Dallas,TX,South,2024-08-29,true
+C00056,Aria,Smith,aria.smith.56@example.com,Columbus,OH,Midwest,2025-09-13,true
+C00057,Liam,Smith,liam.smith.57@example.com,Los Angeles,CA,West,2024-09-06,true
+C00058,Liam,Brown,liam.brown.58@example.com,Miami,FL,South,2025-07-13,true
+C00059,Ava,Williams,ava.williams.59@example.com,San Francisco,CA,West,2025-12-01,true
+C00060,Noah,Taylor,noah.taylor.60@example.com,Seattle,WA,West,2024-04-18,true
+C00061,Lucas,Taylor,lucas.taylor.61@example.com,Columbus,OH,Midwest,2024-08-01,true
+C00062,James,Miller,james.miller.62@example.com,New York,NY,East,2025-06-14,true
+C00063,Mia,Taylor,mia.taylor.63@example.com,San Francisco,CA,West,2025-02-24,true
+C00064,James,Jones,james.jones.64@example.com,Philadelphia,PA,East,2024-03-06,true
+C00065,Amelia,Anderson,amelia.anderson.65@example.com,Los Angeles,CA,West,2025-07-19,true
+C00066,Ava,Moore,ava.moore.66@example.com,Seattle,WA,West,2024-04-21,true
+C00067,James,Wilson,james.wilson.67@example.com,Austin,TX,South,2025-03-24,true
+C00068,Aria,Wilson,aria.wilson.68@example.com,Chicago,IL,Midwest,2025-09-05,true
+C00069,Evelyn,Jones,evelyn.jones.69@example.com,Dallas,TX,South,2024-02-14,true
+C00070,Leo,Martin,leo.martin.70@example.com,Austin,TX,South,2024-03-20,true
+C00071,Charlotte,Taylor,charlotte.taylor.71@example.com,Boston,MA,East,2025-11-13,true
+C00072,Liam,Anderson,liam.anderson.72@example.com,Chicago,IL,Midwest,2024-08-26,true
+C00073,Leo,Smith,leo.smith.73@example.com,Seattle,WA,West,2024-07-08,true
+C00074,Ethan,Martin,ethan.martin.74@example.com,San Francisco,CA,West,2025-03-15,true
+C00075,Aria,Moore,aria.moore.75@example.com,Chicago,IL,Midwest,2025-08-10,true
+C00076,Aiden,Wilson,aiden.wilson.76@example.com,Austin,TX,South,2025-04-21,true
+C00077,Elijah,Martin,elijah.martin.77@example.com,Portland,OR,West,2024-11-01,true
+C00078,Elijah,Martin,elijah.martin.78@example.com,San Francisco,CA,West,2025-06-19,true
+C00079,Lucas,Moore,lucas.moore.79@example.com,San Francisco,CA,West,2025-07-14,true
+C00080,Mia,Jones,mia.jones.80@example.com,Los Angeles,CA,West,2025-08-18,true
+C00081,Elijah,Williams,elijah.williams.81@example.com,Columbus,OH,Midwest,2025-04-02,true
+C00082,Amelia,Martin,amelia.martin.82@example.com,Austin,TX,South,2025-11-15,true
+C00083,Noah,Martin,noah.martin.83@example.com,Columbus,OH,Midwest,2025-09-15,true
+C00084,Mateo,Jones,mateo.jones.84@example.com,Seattle,WA,West,2025-10-29,true
+C00085,Ava,Smith,ava.smith.85@example.com,Columbus,OH,Midwest,2024-05-06,true
+C00086,Mia,Johnson,mia.johnson.86@example.com,Chicago,IL,Midwest,2025-01-25,true
+C00087,Liam,Williams,liam.williams.87@example.com,San Francisco,CA,West,2024-02-11,true
+C00088,James,Smith,james.smith.88@example.com,Boston,MA,East,2024-07-18,true
+C00089,Mia,Wilson,mia.wilson.89@example.com,Chicago,IL,Midwest,2024-10-02,true
+C00090,Sophia,Anderson,sophia.anderson.90@example.com,Miami,FL,South,2024-10-01,true
+C00091,Amelia,Wilson,amelia.wilson.91@example.com,Los Angeles,CA,West,2025-04-21,true
+C00092,Liam,Jones,liam.jones.92@example.com,Dallas,TX,South,2025-12-02,true
+C00093,Isabella,Thomas,isabella.thomas.93@example.com,Boston,MA,East,2025-03-11,true
+C00094,Amelia,Martin,amelia.martin.94@example.com,Detroit,MI,Midwest,2024-12-30,false
+C00095,Oliver,Smith,oliver.smith.95@example.com,Detroit,MI,Midwest,2025-08-09,false
+C00096,Amelia,Garcia,amelia.garcia.96@example.com,San Francisco,CA,West,2025-05-17,true
+C00097,Ava,Miller,ava.miller.97@example.com,Dallas,TX,South,2025-05-01,true
+C00098,Amelia,Miller,amelia.miller.98@example.com,San Francisco,CA,West,2024-03-15,true
+C00099,Elijah,Taylor,elijah.taylor.99@example.com,Chicago,IL,Midwest,2024-11-13,true
+C00100,Mateo,Anderson,mateo.anderson.100@example.com,Austin,TX,South,2025-08-24,true
+C00101,Grace,Thomas,grace.thomas.101@example.com,Columbus,OH,Midwest,2024-04-12,true
+C00102,Elijah,Brown,elijah.brown.102@example.com,Portland,OR,West,2024-11-03,true
+C00103,Sophia,Miller,sophia.miller.103@example.com,Los Angeles,CA,West,2024-02-14,true
+C00104,Isabella,Taylor,isabella.taylor.104@example.com,San Francisco,CA,West,2024-10-15,true
+C00105,Charlotte,Thomas,charlotte.thomas.105@example.com,Miami,FL,South,2025-03-30,true
+C00106,Ava,Anderson,ava.anderson.106@example.com,Boston,MA,East,2025-11-04,true
+C00107,Aiden,Martin,aiden.martin.107@example.com,Dallas,TX,South,2024-02-19,true
+C00108,Charlotte,Taylor,charlotte.taylor.108@example.com,Austin,TX,South,2025-04-21,true
+C00109,Oliver,Smith,oliver.smith.109@example.com,Austin,TX,South,2025-12-19,true
+C00110,James,Smith,james.smith.110@example.com,Chicago,IL,Midwest,2024-05-24,true
+C00111,Harper,Martin,harper.martin.111@example.com,San Francisco,CA,West,2024-03-21,true
+C00112,Isabella,Johnson,isabella.johnson.112@example.com,San Francisco,CA,West,2025-10-25,true
+C00113,Liam,Taylor,liam.taylor.113@example.com,Detroit,MI,Midwest,2024-06-25,true
+C00114,Aria,Thomas,aria.thomas.114@example.com,New York,NY,East,2024-12-21,true
+C00115,Elijah,Brown,elijah.brown.115@example.com,Columbus,OH,Midwest,2024-01-29,true
+C00116,Amelia,Jones,amelia.jones.116@example.com,Miami,FL,South,2025-03-19,true
+C00117,Harper,Johnson,harper.johnson.117@example.com,Detroit,MI,Midwest,2024-01-29,true
+C00118,Sophia,Moore,sophia.moore.118@example.com,Miami,FL,South,2025-11-11,true
+C00119,Ava,Smith,ava.smith.119@example.com,San Francisco,CA,West,2024-02-17,true
+C00120,Mateo,Anderson,mateo.anderson.120@example.com,New York,NY,East,2025-02-03,true
+C00121,Charlotte,Smith,charlotte.smith.121@example.com,Dallas,TX,South,2024-10-22,true
+C00122,Elijah,Wilson,elijah.wilson.122@example.com,Portland,OR,West,2024-10-13,true
+C00123,Mateo,Wilson,mateo.wilson.123@example.com,Philadelphia,PA,East,2024-07-22,true
+C00124,Elijah,Taylor,elijah.taylor.124@example.com,Los Angeles,CA,West,2024-12-22,true
+C00125,Liam,Moore,liam.moore.125@example.com,Boston,MA,East,2025-01-10,true
+C00126,Noah,Martin,noah.martin.126@example.com,Philadelphia,PA,East,2024-11-25,true
+C00127,Evelyn,Smith,evelyn.smith.127@example.com,Seattle,WA,West,2025-09-21,true
+C00128,Sophia,Moore,sophia.moore.128@example.com,Portland,OR,West,2024-02-15,true
+C00129,Ava,Wilson,ava.wilson.129@example.com,San Francisco,CA,West,2024-11-11,true
+C00130,Ethan,Taylor,ethan.taylor.130@example.com,Miami,FL,South,2025-12-20,true
+C00131,Mateo,Brown,mateo.brown.131@example.com,Los Angeles,CA,West,2025-10-11,true
+C00132,Leo,Anderson,leo.anderson.132@example.com,Austin,TX,South,2024-10-10,true
+C00133,Ava,Johnson,ava.johnson.133@example.com,Portland,OR,West,2024-05-19,true
+C00134,Elijah,Miller,elijah.miller.134@example.com,Miami,FL,South,2025-06-22,true
+C00135,Grace,Martin,grace.martin.135@example.com,Los Angeles,CA,West,2024-07-13,true
+C00136,Mateo,Moore,mateo.moore.136@example.com,Dallas,TX,South,2024-10-18,true
+C00137,Amelia,Williams,amelia.williams.137@example.com,Seattle,WA,West,2024-07-04,true
+C00138,Amelia,Taylor,amelia.taylor.138@example.com,San Francisco,CA,West,2025-05-10,true
+C00139,Noah,Moore,noah.moore.139@example.com,Boston,MA,East,2024-09-08,true
+C00140,James,Williams,james.williams.140@example.com,Philadelphia,PA,East,2025-01-14,true
+C00141,Aria,Williams,aria.williams.141@example.com,Seattle,WA,West,2024-04-01,false
+C00142,Lucas,Anderson,lucas.anderson.142@example.com,San Francisco,CA,West,2024-03-06,true
+C00143,Isabella,Wilson,isabella.wilson.143@example.com,Philadelphia,PA,East,2024-11-03,true
+C00144,Isabella,Davis,isabella.davis.144@example.com,New York,NY,East,2024-12-22,true
+C00145,Evelyn,Taylor,evelyn.taylor.145@example.com,Philadelphia,PA,East,2024-07-19,true
+C00146,Liam,Smith,liam.smith.146@example.com,Miami,FL,South,2024-02-24,true
+C00147,Mateo,Taylor,mateo.taylor.147@example.com,Dallas,TX,South,2025-09-15,true
+C00148,Ethan,Smith,ethan.smith.148@example.com,Austin,TX,South,2025-12-22,true
+C00149,Aria,Anderson,aria.anderson.149@example.com,San Francisco,CA,West,2025-02-02,true
+C00150,Aria,Taylor,aria.taylor.150@example.com,Chicago,IL,Midwest,2025-08-28,true
+C00151,Isabella,Williams,isabella.williams.151@example.com,Miami,FL,South,2025-07-06,true
+C00152,Amelia,Garcia,amelia.garcia.152@example.com,Austin,TX,South,2024-02-26,true
+C00153,Mia,Johnson,mia.johnson.153@example.com,Los Angeles,CA,West,2024-04-21,true
+C00154,Harper,Anderson,harper.anderson.154@example.com,Columbus,OH,Midwest,2025-04-07,true
+C00155,Charlotte,Garcia,charlotte.garcia.155@example.com,New York,NY,East,2025-07-10,true
+C00156,Elijah,Taylor,elijah.taylor.156@example.com,Austin,TX,South,2025-01-19,true
+C00157,James,Garcia,james.garcia.157@example.com,Chicago,IL,Midwest,2025-02-28,true
+C00158,Mateo,Wilson,mateo.wilson.158@example.com,Chicago,IL,Midwest,2025-08-05,true
+C00159,Liam,Miller,liam.miller.159@example.com,San Francisco,CA,West,2025-10-08,true
+C00160,Amelia,Davis,amelia.davis.160@example.com,Seattle,WA,West,2025-06-28,true
+C00161,Grace,Jones,grace.jones.161@example.com,Portland,OR,West,2024-09-23,false
+C00162,Grace,Anderson,grace.anderson.162@example.com,San Francisco,CA,West,2025-03-31,true
+C00163,Mateo,Davis,mateo.davis.163@example.com,New York,NY,East,2025-10-14,false
+C00164,Ethan,Wilson,ethan.wilson.164@example.com,Seattle,WA,West,2024-10-08,true
+C00165,Sophia,Miller,sophia.miller.165@example.com,Chicago,IL,Midwest,2025-03-22,true
+C00166,Oliver,Anderson,oliver.anderson.166@example.com,Portland,OR,West,2025-05-16,true
+C00167,Lucas,Smith,lucas.smith.167@example.com,Austin,TX,South,2025-05-02,true
+C00168,Charlotte,Garcia,charlotte.garcia.168@example.com,Los Angeles,CA,West,2024-02-05,true
+C00169,Lucas,Wilson,lucas.wilson.169@example.com,San Francisco,CA,West,2024-01-15,true
+C00170,Elijah,Taylor,elijah.taylor.170@example.com,San Francisco,CA,West,2025-07-27,true
+C00171,Mateo,Moore,mateo.moore.171@example.com,Detroit,MI,Midwest,2024-12-25,false
+C00172,Liam,Miller,liam.miller.172@example.com,Columbus,OH,Midwest,2024-07-17,true
+C00173,Elijah,Thomas,elijah.thomas.173@example.com,Miami,FL,South,2025-03-10,true
+C00174,Mia,Jones,mia.jones.174@example.com,Portland,OR,West,2025-11-21,true
+C00175,Elijah,Jones,elijah.jones.175@example.com,Columbus,OH,Midwest,2025-09-16,true
+C00176,Amelia,Davis,amelia.davis.176@example.com,San Francisco,CA,West,2025-04-13,true
+C00177,James,Miller,james.miller.177@example.com,New York,NY,East,2025-05-19,true
+C00178,Isabella,Smith,isabella.smith.178@example.com,San Francisco,CA,West,2025-09-15,true
+C00179,Leo,Anderson,leo.anderson.179@example.com,Columbus,OH,Midwest,2025-04-20,false
+C00180,Sophia,Brown,sophia.brown.180@example.com,Austin,TX,South,2024-07-21,true
+C00181,Ava,Moore,ava.moore.181@example.com,Austin,TX,South,2025-08-20,true
+C00182,Evelyn,Miller,evelyn.miller.182@example.com,San Francisco,CA,West,2025-05-22,true
+C00183,Charlotte,Garcia,charlotte.garcia.183@example.com,Dallas,TX,South,2025-12-08,true
+C00184,Liam,Martin,liam.martin.184@example.com,Detroit,MI,Midwest,2025-12-02,true
+C00185,James,Garcia,james.garcia.185@example.com,Portland,OR,West,2024-09-28,true
+C00186,Aiden,Garcia,aiden.garcia.186@example.com,Portland,OR,West,2024-06-15,true
+C00187,Elijah,Brown,elijah.brown.187@example.com,Austin,TX,South,2025-06-29,true
+C00188,Grace,Williams,grace.williams.188@example.com,Portland,OR,West,2024-05-15,true
+C00189,Grace,Martin,grace.martin.189@example.com,Austin,TX,South,2025-07-18,true
+C00190,Noah,Thomas,noah.thomas.190@example.com,Detroit,MI,Midwest,2025-04-19,true
+C00191,Liam,Moore,liam.moore.191@example.com,Boston,MA,East,2024-03-24,true
+C00192,Aria,Williams,aria.williams.192@example.com,New York,NY,East,2024-06-19,true
+C00193,Ethan,Jones,ethan.jones.193@example.com,Los Angeles,CA,West,2025-03-25,true
+C00194,Elijah,Wilson,elijah.wilson.194@example.com,Austin,TX,South,2024-08-24,true
+C00195,Aria,Jones,aria.jones.195@example.com,Columbus,OH,Midwest,2024-08-21,true
+C00196,Oliver,Martin,oliver.martin.196@example.com,Dallas,TX,South,2025-03-20,true
+C00197,Noah,Smith,noah.smith.197@example.com,Miami,FL,South,2025-11-28,true
+C00198,Isabella,Davis,isabella.davis.198@example.com,Seattle,WA,West,2025-09-08,true
+C00199,Mia,Jones,mia.jones.199@example.com,Philadelphia,PA,East,2025-02-28,true
+C00200,James,Taylor,james.taylor.200@example.com,Philadelphia,PA,East,2024-10-04,true
+C00201,Isabella,Jones,isabella.jones.201@example.com,Seattle,WA,West,2025-02-07,true
+C00202,Mateo,Martin,mateo.martin.202@example.com,San Francisco,CA,West,2025-05-18,true
+C00203,Aiden,Garcia,aiden.garcia.203@example.com,Miami,FL,South,2024-05-24,true
+C00204,Mateo,Williams,mateo.williams.204@example.com,New York,NY,East,2025-02-09,true
+C00205,Aria,Williams,aria.williams.205@example.com,San Francisco,CA,West,2024-06-23,true
+C00206,Mateo,Johnson,mateo.johnson.206@example.com,Los Angeles,CA,West,2025-09-28,true
+C00207,Oliver,Taylor,oliver.taylor.207@example.com,Dallas,TX,South,2024-02-06,true
+C00208,Oliver,Anderson,oliver.anderson.208@example.com,Chicago,IL,Midwest,2025-10-25,true
+C00209,Harper,Williams,harper.williams.209@example.com,Columbus,OH,Midwest,2024-10-27,true
+C00210,Liam,Davis,liam.davis.210@example.com,Seattle,WA,West,2024-09-29,true
+C00211,Grace,Davis,grace.davis.211@example.com,Los Angeles,CA,West,2024-01-29,false
+C00212,Leo,Wilson,leo.wilson.212@example.com,San Francisco,CA,West,2025-10-29,true
+C00213,Elijah,Taylor,elijah.taylor.213@example.com,Columbus,OH,Midwest,2025-01-15,false
+C00214,Sophia,Moore,sophia.moore.214@example.com,Detroit,MI,Midwest,2024-07-10,true
+C00215,Aiden,Miller,aiden.miller.215@example.com,Portland,OR,West,2024-03-24,true
+C00216,Ava,Davis,ava.davis.216@example.com,Miami,FL,South,2025-09-19,true
+C00217,Charlotte,Johnson,charlotte.johnson.217@example.com,Miami,FL,South,2024-07-07,true
+C00218,Ethan,Brown,ethan.brown.218@example.com,Los Angeles,CA,West,2025-12-23,true
+C00219,James,Miller,james.miller.219@example.com,San Francisco,CA,West,2025-07-03,true
+C00220,James,Thomas,james.thomas.220@example.com,Austin,TX,South,2024-08-16,true
+C00221,Noah,Thomas,noah.thomas.221@example.com,Chicago,IL,Midwest,2025-09-21,true
+C00222,Oliver,Davis,oliver.davis.222@example.com,Chicago,IL,Midwest,2024-10-29,true
+C00223,Ava,Martin,ava.martin.223@example.com,Detroit,MI,Midwest,2024-12-09,true
+C00224,Amelia,Williams,amelia.williams.224@example.com,Columbus,OH,Midwest,2025-03-05,true
+C00225,Grace,Jones,grace.jones.225@example.com,Detroit,MI,Midwest,2025-03-05,true
+C00226,Aiden,Anderson,aiden.anderson.226@example.com,Chicago,IL,Midwest,2024-05-18,true
+C00227,Ava,Williams,ava.williams.227@example.com,Detroit,MI,Midwest,2025-10-04,true
+C00228,Elijah,Taylor,elijah.taylor.228@example.com,Chicago,IL,Midwest,2024-09-12,true
+C00229,Liam,Johnson,liam.johnson.229@example.com,Philadelphia,PA,East,2025-12-23,true
+C00230,Leo,Smith,leo.smith.230@example.com,New York,NY,East,2025-01-08,true
+C00231,Ava,Miller,ava.miller.231@example.com,Austin,TX,South,2024-07-02,true
+C00232,Amelia,Wilson,amelia.wilson.232@example.com,Detroit,MI,Midwest,2024-03-08,true
+C00233,Lucas,Taylor,lucas.taylor.233@example.com,Austin,TX,South,2025-03-04,true
+C00234,Grace,Taylor,grace.taylor.234@example.com,Miami,FL,South,2025-01-28,true
+C00235,Isabella,Martin,isabella.martin.235@example.com,Dallas,TX,South,2025-03-22,true
+C00236,Noah,Martin,noah.martin.236@example.com,Portland,OR,West,2024-09-12,true
+C00237,Lucas,Moore,lucas.moore.237@example.com,Los Angeles,CA,West,2025-02-14,true
+C00238,Lucas,Thomas,lucas.thomas.238@example.com,Austin,TX,South,2024-08-01,true
+C00239,Grace,Taylor,grace.taylor.239@example.com,San Francisco,CA,West,2024-04-17,true
+C00240,Lucas,Miller,lucas.miller.240@example.com,Portland,OR,West,2025-01-11,true
+C00241,James,Martin,james.martin.241@example.com,Chicago,IL,Midwest,2025-03-15,true
+C00242,Lucas,Davis,lucas.davis.242@example.com,Los Angeles,CA,West,2025-10-20,true
+C00243,Oliver,Garcia,oliver.garcia.243@example.com,Detroit,MI,Midwest,2024-02-08,true
+C00244,Ava,Miller,ava.miller.244@example.com,Dallas,TX,South,2024-01-29,true
+C00245,Aria,Martin,aria.martin.245@example.com,Portland,OR,West,2025-01-01,true
+C00246,Aiden,Smith,aiden.smith.246@example.com,Boston,MA,East,2024-12-25,false
+C00247,Evelyn,Miller,evelyn.miller.247@example.com,Dallas,TX,South,2025-12-04,true
+C00248,Noah,Miller,noah.miller.248@example.com,Seattle,WA,West,2024-09-10,true
+C00249,Liam,Taylor,liam.taylor.249@example.com,San Francisco,CA,West,2025-02-11,true
+C00250,Leo,Martin,leo.martin.250@example.com,Columbus,OH,Midwest,2024-01-10,true
+C00251,Noah,Wilson,noah.wilson.251@example.com,San Francisco,CA,West,2025-11-18,true
+C00252,Evelyn,Smith,evelyn.smith.252@example.com,New York,NY,East,2024-06-05,true
+C00253,Grace,Anderson,grace.anderson.253@example.com,Boston,MA,East,2024-11-11,true
+C00254,Elijah,Moore,elijah.moore.254@example.com,Chicago,IL,Midwest,2025-05-19,true
+C00255,Elijah,Smith,elijah.smith.255@example.com,San Francisco,CA,West,2024-04-21,true
+C00256,Oliver,Martin,oliver.martin.256@example.com,Chicago,IL,Midwest,2025-02-19,true
+C00257,Harper,Miller,harper.miller.257@example.com,Portland,OR,West,2024-02-15,true
+C00258,Leo,Wilson,leo.wilson.258@example.com,Dallas,TX,South,2024-05-19,true
+C00259,Aiden,Garcia,aiden.garcia.259@example.com,Chicago,IL,Midwest,2024-01-22,true
+C00260,Aiden,Williams,aiden.williams.260@example.com,Dallas,TX,South,2024-04-13,true
+C00261,Elijah,Jones,elijah.jones.261@example.com,Dallas,TX,South,2025-06-06,true
+C00262,Lucas,Anderson,lucas.anderson.262@example.com,Portland,OR,West,2025-09-12,true
+C00263,Leo,Garcia,leo.garcia.263@example.com,Portland,OR,West,2024-06-17,true
+C00264,Oliver,Taylor,oliver.taylor.264@example.com,Dallas,TX,South,2025-05-22,true
+C00265,Evelyn,Wilson,evelyn.wilson.265@example.com,Dallas,TX,South,2025-09-23,true
+C00266,Isabella,Anderson,isabella.anderson.266@example.com,San Francisco,CA,West,2024-09-29,true
+C00267,Leo,Moore,leo.moore.267@example.com,Detroit,MI,Midwest,2025-07-13,true
+C00268,Aria,Miller,aria.miller.268@example.com,Chicago,IL,Midwest,2025-10-15,true
+C00269,Lucas,Jones,lucas.jones.269@example.com,Los Angeles,CA,West,2025-06-12,true
+C00270,Charlotte,Williams,charlotte.williams.270@example.com,Miami,FL,South,2025-12-22,true
+C00271,Mia,Wilson,mia.wilson.271@example.com,Columbus,OH,Midwest,2024-08-22,true
+C00272,Amelia,Wilson,amelia.wilson.272@example.com,Detroit,MI,Midwest,2025-05-27,true
+C00273,Mateo,Thomas,mateo.thomas.273@example.com,Austin,TX,South,2025-10-20,false
+C00274,Mia,Davis,mia.davis.274@example.com,Los Angeles,CA,West,2025-11-08,true
+C00275,Isabella,Garcia,isabella.garcia.275@example.com,Seattle,WA,West,2025-11-10,true
+C00276,Mia,Martin,mia.martin.276@example.com,Boston,MA,East,2024-07-22,true
+C00277,Grace,Moore,grace.moore.277@example.com,Dallas,TX,South,2025-09-23,true
+C00278,Liam,Davis,liam.davis.278@example.com,Austin,TX,South,2025-04-06,true
+C00279,James,Williams,james.williams.279@example.com,Miami,FL,South,2024-08-09,false
+C00280,Liam,Anderson,liam.anderson.280@example.com,Dallas,TX,South,2024-11-29,true
+C00281,Oliver,Martin,oliver.martin.281@example.com,Austin,TX,South,2024-11-10,true
+C00282,Liam,Moore,liam.moore.282@example.com,Dallas,TX,South,2024-07-20,true
+C00283,Mateo,Johnson,mateo.johnson.283@example.com,New York,NY,East,2025-01-21,false
+C00284,Aria,Davis,aria.davis.284@example.com,Seattle,WA,West,2024-04-08,true
+C00285,Elijah,Miller,elijah.miller.285@example.com,Seattle,WA,West,2024-03-04,true
+C00286,Noah,Thomas,noah.thomas.286@example.com,Portland,OR,West,2024-01-17,true
+C00287,Elijah,Moore,elijah.moore.287@example.com,New York,NY,East,2025-09-21,true
+C00288,Ethan,Davis,ethan.davis.288@example.com,Columbus,OH,Midwest,2025-08-25,true
+C00289,Ethan,Miller,ethan.miller.289@example.com,San Francisco,CA,West,2024-03-06,true
+C00290,Grace,Garcia,grace.garcia.290@example.com,Seattle,WA,West,2024-01-17,true
+C00291,Leo,Anderson,leo.anderson.291@example.com,Columbus,OH,Midwest,2024-08-07,true
+C00292,Isabella,Thomas,isabella.thomas.292@example.com,Austin,TX,South,2024-01-19,true
+C00293,Charlotte,Wilson,charlotte.wilson.293@example.com,Dallas,TX,South,2024-09-29,true
+C00294,James,Brown,james.brown.294@example.com,Detroit,MI,Midwest,2024-04-16,true
+C00295,Isabella,Miller,isabella.miller.295@example.com,Los Angeles,CA,West,2024-11-09,true
+C00296,Leo,Miller,leo.miller.296@example.com,New York,NY,East,2025-01-12,true
+C00297,Lucas,Jones,lucas.jones.297@example.com,Austin,TX,South,2025-08-19,true
+C00298,Noah,Martin,noah.martin.298@example.com,Columbus,OH,Midwest,2025-01-13,true
+C00299,Mia,Moore,mia.moore.299@example.com,San Francisco,CA,West,2024-05-13,true
+C00300,Harper,Thomas,harper.thomas.300@example.com,Philadelphia,PA,East,2025-01-05,true
